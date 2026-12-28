@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#08090b">
+<meta name="description" content="STORM Research is an independent educational resource for research literacy, scientific literature, terminology, and research tools.">
+<title>STORM Research — Peptide Education, Research Literacy & Resources</title>
+<style>
+:root{--bg:#08090b;--panel:#111318;--panel2:#171a20;--line:#2a2e36;--silver:#aeb4bd;--platinum:#f3f4f6;--muted:#9299a4;--white:#f7f8fa;--max:1160px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--white);font:16px/1.65 Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}a{color:inherit;text-decoration:none}button{font:inherit}.wrap{width:min(var(--max),calc(100% - 44px));margin:auto}.topline{height:3px;background:linear-gradient(90deg,#444b56,#e4e7eb,#777f8a,#252a31)}header{position:sticky;top:0;z-index:10;background:rgba(8,9,11,.88);backdrop-filter:blur(18px);border-bottom:1px solid rgba(174,180,189,.15)}.nav{height:78px;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{display:flex;align-items:center;gap:12px;letter-spacing:.16em;font-weight:800}.mark{width:34px;height:34px;border:1px solid #aeb4bd;border-radius:9px;display:grid;place-items:center;color:#e7eaee;font-size:16px;transform:skew(-8deg);box-shadow:inset 0 0 14px #aeb4bd22}.brand small{display:block;font-size:9px;letter-spacing:.31em;color:var(--muted);font-weight:600;margin-top:1px}.links{display:flex;gap:25px;color:#c0c5cc;font-size:13px}.links a:hover,.textlink:hover{color:white}.navcta,.btn{display:inline-flex;align-items:center;justify-content:center;border:1px solid #aeb4bd;border-radius:4px;padding:11px 17px;font-size:12px;letter-spacing:.08em;text-transform:uppercase;font-weight:700;transition:.2s}.navcta:hover,.btn.primary:hover{background:#f3f4f6;color:#08090b}.menu{display:none;background:none;border:1px solid var(--line);color:white;padding:8px 11px;border-radius:4px}
+.hero{position:relative;overflow:hidden;padding:108px 0 92px;border-bottom:1px solid var(--line);background:radial-gradient(ellipse at 78% 28%,#9ba5b31b,transparent 35%),linear-gradient(130deg,#08090b 30%,#101319 100%)}.hero:after{content:"";position:absolute;right:-100px;top:-200px;width:580px;height:580px;border:1px solid #c4cbd41b;border-radius:50%;box-shadow:0 0 0 45px #c4cbd408,0 0 0 90px #c4cbd405;pointer-events:none}.eyebrow{font-size:10px;letter-spacing:.28em;text-transform:uppercase;color:var(--silver);font-weight:700}.hero h1{font-size:clamp(48px,8vw,94px);line-height:.99;letter-spacing:-.065em;max-width:820px;margin:22px 0}.hero h1 span{color:#aeb4bd}.hero p{max-width:620px;color:#aeb4bd;font-size:17px;margin:0 0 30px}.actions{display:flex;gap:12px;flex-wrap:wrap}.btn.primary{background:var(--platinum);color:#090a0c;border-color:var(--platinum)}.btn.secondary{border-color:#505761;color:#e1e4e8}.hero-note{margin-top:52px;padding-top:18px;border-top:1px solid #ffffff1c;display:flex;gap:35px;flex-wrap:wrap;color:#9299a4;font-size:10px;letter-spacing:.16em;text-transform:uppercase}.hero-note b{color:#e1e4e8;font-weight:600}
+section{padding:82px 0;border-bottom:1px solid var(--line)}.sectionhead{display:flex;justify-content:space-between;align-items:end;gap:24px;margin-bottom:32px}.sectionhead h2{font-size:clamp(30px,4vw,46px);line-height:1.08;letter-spacing:-.045em;margin:10px 0 0}.sectionhead p{max-width:440px;color:var(--muted);margin:0;font-size:14px}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.card{background:linear-gradient(145deg,#15181e,#0e1014);border:1px solid var(--line);padding:25px;border-radius:7px;min-height:205px;display:flex;flex-direction:column;transition:.2s}.card:hover{border-color:#78818d;transform:translateY(-2px)}.num{color:#7d8692;font-size:11px;letter-spacing:.16em}.card h3{font-size:20px;letter-spacing:-.025em;margin:24px 0 8px}.card p{color:var(--muted);font-size:13px;margin:0 0 20px}.textlink{margin-top:auto;color:#dfe3e8;font-size:11px;letter-spacing:.12em;text-transform:uppercase;font-weight:700}.split{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}.featurepanel{border:1px solid var(--line);border-radius:7px;background:linear-gradient(145deg,#191d24,#0d0f13);padding:30px;min-height:300px;position:relative;overflow:hidden}.featurepanel:after{content:"";position:absolute;width:260px;height:260px;border:1px solid #aeb4bd28;border-radius:50%;right:-75px;bottom:-120px;box-shadow:0 0 0 25px #aeb4bd09,0 0 0 55px #aeb4bd07}.featurepanel .big{font-size:clamp(44px,6vw,72px);font-weight:800;letter-spacing:-.08em;color:#dfe3e8;line-height:1}.featurepanel .sub{font-size:10px;letter-spacing:.25em;color:var(--muted);margin-top:12px}.featurepanel .rule{height:1px;background:var(--line);margin:34px 0 18px}.featurepanel p{max-width:330px;color:#aeb4bd;font-size:13px}.copy h2{font-size:clamp(30px,4vw,44px);line-height:1.1;letter-spacing:-.045em;margin:12px 0 18px}.copy p{color:var(--muted);font-size:14px}.copy ul{padding-left:18px;color:#c7ccd3;font-size:13px}.copy li{padding:5px 0}.notice{border:1px solid #555d68;background:#111419;padding:22px;border-radius:6px;color:#c4cad2;font-size:13px}.notice strong{color:#f1f3f5}.partner{display:flex;justify-content:space-between;align-items:center;gap:20px;padding:22px 0;border-top:1px solid var(--line)}.partner:last-child{border-bottom:1px solid var(--line)}.partner h3{margin:0 0 4px;font-size:18px}.partner p{margin:0;color:var(--muted);font-size:12px}.partner .code{font-family:ui-monospace,monospace;color:#f3f4f6;border:1px solid #555d68;padding:8px 12px;border-radius:4px;font-size:12px;white-space:nowrap}
+footer{padding:45px 0 30px;background:#060709}.foot{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap}.foot p{max-width:470px;color:var(--muted);font-size:12px}.footlinks{display:flex;gap:18px;flex-wrap:wrap;color:#b7bdc6;font-size:12px}.copyright{border-top:1px solid var(--line);margin-top:35px;padding-top:18px;color:#747c87;font-size:10px;letter-spacing:.1em;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+@media(max-width:800px){.links{display:none;position:absolute;top:78px;left:0;right:0;background:#0b0d11;border-bottom:1px solid var(--line);padding:20px 24px;flex-direction:column;gap:18px}.links.open{display:flex}.menu{display:block}.navcta{display:none}.grid{grid-template-columns:1fr 1fr}.split{grid-template-columns:1fr;gap:30px}.hero{padding:80px 0 65px}.sectionhead{align-items:start;flex-direction:column}section{padding:62px 0}}
+@media(max-width:520px){.wrap{width:min(100% - 32px,var(--max))}.grid{grid-template-columns:1fr}.hero h1{font-size:53px}.hero p{font-size:15px}.hero-note{gap:14px}.partner{align-items:flex-start;flex-direction:column}.partner .code{white-space:normal}}
+</style>
+</head>
+<body>
+<div class="topline"></div>
+<header><div class="wrap nav">
+<a class="brand" href="#home" aria-label="STORM Research home"><span class="mark">S</span><span>STORM<small>RESEARCH</small></span></a>
+<nav class="links" id="navlinks"><a href="#featured-partner">Partner</a><a href="#library">Research Library</a><a href="#compound-profiles">Compound Profiles</a><a href="#knowledge">Knowledge Center</a><a href="#tools">Resources</a><a href="#about">About</a></nav>
+<a class="navcta" href="#library">Explore the library ↗</a><button class="menu" id="menu" aria-label="Open navigation">Menu</button>
+</div></header>
+<main id="home">
+<div class="hero"><div class="wrap">
+<div class="eyebrow">Independent research education</div>
+<h1>Clarity in a world<br>of <span>complexity.</span></h1>
+<p>STORM Research is an independent educational platform for exploring scientific literature, understanding research terminology, and finding thoughtfully organized learning resources.</p>
+<div class="actions"><a class="btn primary" href="#library">Explore research library</a><a class="btn secondary" href="#about">Discover STORM</a></div>
+<div class="hero-note"><span><b>01</b> &nbsp; EDUCATION FIRST</span><span><b>02</b> &nbsp; SOURCE-LED LEARNING</span><span><b>03</b> &nbsp; TRANSPARENT PARTNERSHIPS</span></div>
+</div></div>
+<section id="featured-partner"><div class="wrap">
+<div class="sectionhead"><div><div class="eyebrow">01 / Featured partner</div><h2>Our research partner</h2></div><p>Explore our featured partner and use the STORM affiliate code where eligible. This commercial relationship is disclosed clearly and is separate from STORM's educational content.</p></div>
+<div class="partner" style="border:1px solid #555d68;border-radius:7px;padding:26px;background:linear-gradient(120deg,#171a20,#0c0e12)">
+<div><div class="eyebrow">FEATURED AFFILIATE PARTNER</div><h3 style="font-size:24px;margin-top:9px">Void Research</h3><p>Visit the partner's website to review its own product information, terms, and applicable restrictions.</p><p style="margin-top:16px"><a class="btn primary" href="https://voidresearch.shop/?ref=STORM&utm_source=affiliate&utm_medium=referral&utm_campaign=STORM" target="_blank" rel="sponsored noopener noreferrer">Visit Void Research ↗</a></p></div>
+<div class="code">AFFILIATE CODE: STORM</div>
+</div>
+<div class="notice" style="margin-top:14px"><strong>Affiliate disclosure.</strong> STORM may receive a commission when visitors use this partner link or code. This financial relationship does not represent scientific endorsement or a medical recommendation. Affiliate compensation does not determine STORM's educational conclusions.</div>
+</div></section>
+<section id="library"><div class="wrap">
+<div class="sectionhead"><div><div class="eyebrow">02 / Explore</div><h2>Research Library</h2></div><p>Structured educational overviews and pathways into published research. Content is informational and should not be interpreted as medical guidance.</p></div>
+<div class="grid">
+<article class="card"><div class="num">TOPIC / 001</div><h3>Research compound overviews</h3><p>Learn how to read compound profiles, understand terminology, and distinguish established findings from unanswered questions.</p><a class="textlink" href="#safety">View editorial standards ↗</a></article>
+<article class="card"><div class="num">TOPIC / 002</div><h3>Scientific literature</h3><p>Guidance for evaluating study design, evidence quality, limitations, and the difference between preclinical and clinical research.</p><a class="textlink" href="#knowledge">Explore learning topics ↗</a></article>
+<article class="card"><div class="num">TOPIC / 003</div><h3>Research literacy</h3><p>Build familiarity with common scientific terms, citations, uncertainty, and responsible interpretation of research findings.</p><a class="textlink" href="#knowledge">Visit knowledge center ↗</a></article>
+</div></div></section>
+
+<section id="compound-profiles"><div class="wrap">
+<div class="sectionhead"><div><div class="eyebrow">03 / Compound reference</div><h2>Compound library</h2></div><p> These pages explain research context and evidence limitations—not product recommendations, treatment options, or instructions for use.</p></div>
+<div class="notice" style="margin-bottom:18px"><strong>How to read these profiles.</strong> Evidence labels describe the evidence for the specific topic discussed, not an overall rating of a compound's usefulness. Biological activity, early research, and clinical effectiveness are different things. Regulatory status can change; profile information should be checked against current primary sources before publication updates.</div>
+<div class="grid">
+<article class="card" id="retatrutide-profile">
+<div class="num">PROFILE / 001 · METABOLIC SIGNALING</div><h3>Retatrutide</h3>
+<p><strong style="color:#dfe3e8">Evidence context:</strong> Investigational · clinical development.</p>
+<p>Retatrutide is an investigational peptide-based triple agonist being studied for activity at the GIP, GLP-1, and glucagon receptors. Research has examined its potential effects on metabolic pathways and weight-related outcomes.</p>
+<p><strong style="color:#dfe3e8">Safety & limitations:</strong> It remains investigational; results from clinical trials do not establish the identity, quality, safety, or effectiveness of products sold outside controlled clinical research. FDA has warned about unapproved GLP-1 products and specifically identified retatrutide as not eligible for use in compounding under federal law.</p>
+<p><strong style="color:#dfe3e8">Regulatory context:</strong> Not FDA-approved as of December 27, 2026. Do not interpret research-stage status as authorization for clinical use.</p>
+<a class="textlink" href="https://www.fda.gov/drugs/drug-alerts-and-statements/fdas-concerns-unapproved-glp-1-drugs-used-weight-loss" target="_blank" rel="noopener noreferrer">FDA: concerns about unapproved GLP-1 drugs ↗</a>
+</article>
+<article class="card" id="ghk-cu-profile">
+<div class="num">PROFILE / 002 · CELLULAR & SKIN BIOLOGY</div><h3>GHK-Cu</h3>
+<p><strong style="color:#dfe3e8">Evidence context:</strong> Biological research · route-specific evidence.</p>
+<p>GHK-Cu is a copper-binding tripeptide studied for its role in cellular signaling, skin biology, extracellular-matrix processes, and tissue remodeling. Research findings vary by model, formulation, and route of exposure.</p>
+<p><strong style="color:#dfe3e8">Safety & limitations:</strong> Evidence from topical or laboratory research should not be generalized to injectable formulations. FDA has identified limited human safety data and potential concerns involving immunogenicity, aggregation, and peptide-related impurities for certain compounded injectable GHK-Cu products.</p>
+<p><strong style="color:#dfe3e8">Regulatory context:</strong> GHK-Cu is not an FDA-approved drug for the broad therapeutic claims sometimes associated with it. Regulatory status and evidence depend on the specific product and intended use.</p>
+<a class="textlink" href="https://www.fda.gov/drugs/human-drug-compounding/certain-bulk-drug-substances-use-compounding-may-present-significant-safety-risks" target="_blank" rel="noopener noreferrer">FDA: bulk drug substances that may present significant safety risks ↗</a>
+</article>
+<article class="card" id="glutathione-profile">
+<div class="num">PROFILE / 003 · CELLULAR & ANTIOXIDANT BIOLOGY</div><h3>Glutathione</h3>
+<p><strong style="color:#dfe3e8">Evidence context:</strong> Established biological role · product claims vary.</p>
+<p>Glutathione is a naturally occurring tripeptide made from glutamate, cysteine, and glycine. It contributes to cellular redox balance and antioxidant defense. Its normal biological role does not prove that a particular product or formulation provides a clinical benefit.</p>
+<p><strong style="color:#dfe3e8">Safety & limitations:</strong> Route and product quality matter. FDA has warned compounders not to use dietary-supplement-grade glutathione in injectable products, citing reports of adverse events and concerns including endotoxin contamination. This warning is specific to injectable compounding and should not be generalized to every glutathione product.</p>
+<p><strong style="color:#dfe3e8">Regulatory context:</strong> Glutathione's presence in the body does not confer FDA approval on a specific product, formulation, or medical use.</p>
+<a class="textlink" href="https://www.fda.gov/drugs/human-drug-compounding/fda-reminds-compounders-not-use-dietary-supplement-grade-glutathione-injectables" target="_blank" rel="noopener noreferrer">FDA: glutathione for injectable drug compounding ↗</a>
+</article>
+<article class="card" id="kpv-profile">
+<div class="num">PROFILE / 004 · INFLAMMATORY SIGNALING</div><h3>KPV</h3>
+<p><strong style="color:#dfe3e8">Evidence context:</strong> Preclinical interest · insufficient human evidence.</p>
+<p>KPV is a tripeptide composed of lysine, proline, and valine. It has been discussed in preclinical research involving inflammatory signaling and related biological pathways. Laboratory and animal findings do not establish clinical benefit in people.</p>
+<p><strong style="color:#dfe3e8">Safety & limitations:</strong> FDA reports that it has not identified human exposure data for drug products containing KPV and notes significant uncertainty about potential safety risks. Lack of identified exposure data is not proof of safety.</p>
+<p><strong style="color:#dfe3e8">Regulatory context:</strong> KPV is not an FDA-approved medicine. FDA's compounding safety review describes evidence gaps relevant to assessing this substance.</p>
+<a class="textlink" href="https://www.fda.gov/drugs/human-drug-compounding/certain-bulk-drug-substances-use-compounding-may-present-significant-safety-risks" target="_blank" rel="noopener noreferrer">FDA: bulk drug substances that may present significant safety risks ↗</a>
+</article>
+<article class="card" id="bpc-157-profile">
+<div class="num">PROFILE / 005 · TISSUE & CELLULAR RESEARCH</div><h3>BPC-157</h3>
+<p><strong style="color:#dfe3e8">Evidence context:</strong> Very limited human evidence · predominantly preclinical.</p>
+<p>BPC-157 is a synthetic peptide studied primarily in laboratory and animal models for possible effects on tissue-repair pathways and gastrointestinal biology. Preclinical findings do not establish safety or effectiveness in humans.</p>
+<p><strong style="color:#dfe3e8">Safety & limitations:</strong> The human evidence base is extremely small and has important limitations. FDA has identified potential safety concerns, including immunogenicity, peptide impurities, and lack of adequate safety information.</p>
+<p><strong style="color:#dfe3e8">Regulatory context:</strong> BPC-157 is not an FDA-approved medicine. Research-use-only labeling does not establish suitability for human use.</p>
+<a class="textlink" href="https://pubmed.ncbi.nlm.nih.gov/42885452/" target="_blank" rel="noopener noreferrer">PubMed: systematic review of BPC-157 human studies ↗</a><a class="textlink" href="https://www.fda.gov/drugs/human-drug-compounding/certain-bulk-drug-substances-use-compounding-may-present-significant-safety-risks" target="_blank" rel="noopener noreferrer">FDA: bulk drug substances that may present significant safety risks ↗</a>
+</article>
+<article class="card" id="tb-500-profile">
+<div class="num">PROFILE / 006 · TISSUE & CELLULAR RESEARCH</div><h3>TB-500</h3>
+<p><strong style="color:#dfe3e8">Evidence context:</strong> Insufficient human evidence.</p>
+<p>TB-500 is commonly used to refer to a thymosin-beta-4 fragment. Research interest relates to thymosin-beta-4 biology, including cell migration and tissue-related processes. Findings about the full naturally occurring protein should not automatically be attributed to a fragment.</p>
+<p><strong style="color:#dfe3e8">Safety & limitations:</strong> FDA reports that it has not identified human exposure data for drug products containing the thymosin-beta-4 fragment LKKTETQ and notes concerns such as immunogenicity, aggregation, and peptide-related impurities.</p>
+<p><strong style="color:#dfe3e8">Regulatory context:</strong> TB-500 is not an FDA-approved medicine. The evidence and safety profile of a fragment cannot be assumed from research on a different molecule.</p>
+<a class="textlink" href="https://www.fda.gov/drugs/human-drug-compounding/certain-bulk-drug-substances-use-compounding-may-present-significant-safety-risks" target="_blank" rel="noopener noreferrer">FDA: bulk drug substances that may present significant safety risks ↗</a>
+</article>
+<article class="card" id="mots-c-profile">
+<div class="num">PROFILE / 007 · MITOCHONDRIAL & METABOLIC RESEARCH</div><h3>MOTS-c</h3>
+<p><strong style="color:#dfe3e8">Evidence context:</strong> Early-stage research · insufficient human evidence.</p>
+<p>MOTS-c is a mitochondria-derived peptide investigated for possible roles in cellular stress responses and metabolic regulation. Much of the research remains preclinical; proposed mechanisms should be distinguished from demonstrated clinical outcomes.</p>
+<p><strong style="color:#dfe3e8">Safety & limitations:</strong> FDA reports no identified human exposure data for drug products containing MOTS-c and notes uncertainty involving immunogenicity, peptide impurities, and characterization of the active ingredient.</p>
+<p><strong style="color:#dfe3e8">Regulatory context:</strong> MOTS-c is not an FDA-approved medicine. Human benefit and safety have not been established.</p>
+<a class="textlink" href="https://www.fda.gov/drugs/human-drug-compounding/certain-bulk-drug-substances-use-compounding-may-present-significant-safety-risks" target="_blank" rel="noopener noreferrer">FDA: bulk drug substances that may present significant safety risks ↗</a>
+</article>
+<article class="card" id="cjc-1295-profile">
+<div class="num">PROFILE / 008 · HORMONAL SIGNALING</div><h3>CJC-1295</h3>
+<p><strong style="color:#dfe3e8">Evidence context:</strong> Limited clinical data · safety uncertainties.</p>
+<p>CJC-1295 is a synthetic growth-hormone-releasing-hormone analogue studied for effects on growth-hormone signaling. Different formulations and modified forms should not be assumed to have identical properties.</p>
+<p><strong style="color:#dfe3e8">Safety & limitations:</strong> FDA describes limited clinical data and has noted serious adverse events reported in association with CJC-1295, including increased heart rate and systemic vasodilatory reaction. Potential immunogenicity and peptide impurity concerns have also been identified.</p>
+<p><strong style="color:#dfe3e8">Regulatory context:</strong> CJC-1295 is not an FDA-approved medicine. Research findings do not establish safety for unapproved products or uses.</p>
+<a class="textlink" href="https://www.fda.gov/drugs/human-drug-compounding/certain-bulk-drug-substances-use-compounding-may-present-significant-safety-risks" target="_blank" rel="noopener noreferrer">FDA: bulk drug substances that may present significant safety risks ↗</a>
+</article>
+</div>
+<div class="notice" style="margin-top:18px"><strong>Editorial note.</strong> STORM does not provide dosing, reconstitution, mixing, sourcing, injection, or self-experimentation instructions. Research-use-only labeling does not establish that a substance is approved or appropriate for human or veterinary use. Approved status applies only to specific products and indications. Affiliate relationships do not determine profile inclusion or evidence assessments.</div>
+<div class="notice" style="margin-top:18px"><strong>Profile review date:</strong> December 27, 2026. Regulatory and evidence summaries are time-sensitive and should be reviewed against the linked primary sources before relying on them.</div>
+</div></section>
+
+<section id="knowledge"><div class="wrap">
+<div class="sectionhead"><div><div class="eyebrow">04 / Learn</div><h2>The Peptide Knowledge Center</h2></div><p>A structured starting point for understanding peptide science, research terminology, regulatory categories, and how to interpret evidence. Written for education—not personal treatment decisions.</p></div>
+
+<div class="grid">
+<article class="card"><div class="num">FOUNDATIONS / 001</div><h3>Peptides, explained</h3><p>Explore amino acids, peptide chains, proteins, receptors, and the language researchers use to describe biological signaling.</p><a class="textlink" href="#peptide-basics">Explore fundamentals ↓</a></article>
+<article class="card"><div class="num">TERMINOLOGY / 002</div><h3>Research vocabulary</h3><p>Understand common scientific terms such as agonist, half-life, lyophilization, concentration, and certificate of analysis.</p><a class="textlink" href="#glossary">Browse glossary ↓</a></article>
+<article class="card"><div class="num">REGULATION / 003</div><h3>Know the categories</h3><p>Learn why FDA-approved medicines, compounded drugs, and research-use-only materials are not interchangeable categories.</p><a class="textlink" href="#categories">Compare categories ↓</a></article>
+</div>
+
+<div id="peptide-basics" style="padding-top:62px">
+<div class="eyebrow">01 / Core concepts</div><h2 style="font-size:30px;letter-spacing:-.04em;margin:10px 0 20px">Peptide fundamentals</h2>
+<div class="split">
+<div class="copy"><h3 style="font-size:20px">What is a peptide?</h3><p>A peptide is a molecule made from a relatively short chain of amino acids joined by chemical bonds. Amino acids are also the building blocks of larger proteins. The sequence and structure of a peptide influence its properties and biological activity.</p><h3 style="font-size:20px">How do researchers study them?</h3><p>Depending on the molecule and research question, scientists may investigate how a peptide interacts with a receptor, how it behaves in a biological system, how it is metabolized, and what effects or risks appear in preclinical or clinical studies.</p></div>
+<div class="featurepanel"><div class="eyebrow">A SIMPLE MODEL</div><div class="big" style="font-size:48px;margin-top:26px">AA → PEPTIDE</div><div class="sub">AMINO ACIDS · SEQUENCE · STRUCTURE</div><div class="rule"></div><p>Amino-acid sequence is one part of a molecule's identity. Structure, formulation, purity, and study context matter too.</p></div>
+</div>
+</div>
+
+<div id="glossary" style="padding-top:62px">
+<div class="eyebrow">02 / Reference desk</div><h2 style="font-size:30px;letter-spacing:-.04em;margin:10px 0 20px">Research glossary</h2>
+<div class="grid">
+<article class="card"><div class="num">BIOLOGY</div><h3>Amino acid</h3><p>An organic molecule used as a building block of peptides and proteins.</p></article>
+<article class="card"><div class="num">BIOLOGY</div><h3>Peptide chain</h3><p>A sequence of amino acids connected by peptide bonds. Sequence and structure help determine a molecule's properties.</p></article>
+<article class="card"><div class="num">CELL SIGNALING</div><h3>Receptor</h3><p>A protein or other cellular structure that can bind a signaling molecule and initiate or influence a cellular response.</p></article>
+<article class="card"><div class="num">CELL SIGNALING</div><h3>Agonist</h3><p>A substance that binds to a receptor and activates it. The effect depends on the receptor, tissue, and biological context.</p></article>
+<article class="card"><div class="num">PHARMACOLOGY</div><h3>Half-life</h3><p>The time required for the amount or concentration of a substance in a specified system to decrease by half. It is not a universal measure of duration of effect.</p></article>
+<article class="card"><div class="num">ANALYTICAL SCIENCE</div><h3>Lyophilization</h3><p>A freeze-drying process used to remove water under controlled conditions. It does not, by itself, establish a product's quality or suitability.</p></article>
+<article class="card"><div class="num">MEASUREMENT</div><h3>Mass vs. volume</h3><p>Milligrams (mg) and micrograms (mcg) describe mass. Milliliters (mL) describe volume. They measure different properties and cannot be substituted for one another.</p></article>
+<article class="card"><div class="num">QUALITY DOCUMENTATION</div><h3>Certificate of Analysis (COA)</h3><p>A document reporting selected test results for a sample or batch. A COA's value depends on its traceability, methods, laboratory competence, scope, and authenticity.</p></article>
+<article class="card"><div class="num">ANALYTICAL SCIENCE</div><h3>Purity & identity</h3><p>Identity testing asks what a material is; purity testing estimates the presence of the target relative to detected impurities under a stated method. Neither alone proves clinical safety or effectiveness.</p></article>
+</div>
+<div class="notice" style="margin-top:16px"><strong>Measurement note.</strong> A label, unit, or concentration statement is not enough to establish that a material is appropriate for human use. STORM does not provide dose calculations, mixing instructions, or administration guidance.</div>
+</div>
+
+<div id="categories" style="padding-top:62px">
+<div class="eyebrow">03 / Regulatory literacy</div><h2 style="font-size:30px;letter-spacing:-.04em;margin:10px 0 20px">Three categories. Different rules.</h2>
+<div class="grid">
+<article class="card"><div class="num">CATEGORY / A</div><h3>FDA-approved medicines</h3><p>The FDA has reviewed a specific product for specified uses, considering evidence relevant to safety, effectiveness, and manufacturing quality. Approval applies to the product and its approved labeling—not automatically to every product with a similar ingredient.</p><a class="textlink" href="https://www.fda.gov/consumers/consumer-updates/it-really-fda-approved" target="_blank" rel="noopener noreferrer">FDA: What approval means ↗</a></article>
+<article class="card"><div class="num">CATEGORY / B</div><h3>Compounded drugs</h3><p>Compounded drugs are prepared by qualifying professionals or facilities under applicable legal conditions to address particular patient needs. They are not FDA-approved, and FDA does not conduct the same premarket review of their safety, effectiveness, and quality.</p><a class="textlink" href="https://www.fda.gov/drugs/human-drug-compounding/compounding-and-fda-questions-and-answers" target="_blank" rel="noopener noreferrer">FDA: Compounding Q&amp;A ↗</a></article>
+<article class="card"><div class="num">CATEGORY / C</div><h3>Research-use-only materials</h3><p>Materials labeled for laboratory research are not thereby approved or established for diagnosis, treatment, or personal use. A research label or online availability is not evidence of safety, effectiveness, or legal suitability for human use.</p><a class="textlink" href="https://www.fda.gov/drugs/human-drug-compounding/certain-bulk-drug-substances-use-compounding-may-present-significant-safety-risks" target="_blank" rel="noopener noreferrer">FDA: Compounding safety risks ↗</a></article>
+</div>
+<div class="notice" style="margin-top:16px"><strong>Important distinction.</strong> Compounding is not the same as manufacturing an FDA-approved drug, and a research-use-only label does not create a pathway for human use. Regulatory status can be product-, ingredient-, formulation-, and use-specific. Check current official sources rather than relying on broad claims.</div>
+</div>
+
+<div id="approval" style="padding-top:62px">
+<div class="eyebrow">04 / Evidence pathway</div><h2 style="font-size:30px;letter-spacing:-.04em;margin:10px 0 20px">How medicines are evaluated</h2>
+<div class="grid">
+<article class="card"><div class="num">STAGE 01</div><h3>Discovery & preclinical research</h3><p>Early laboratory and other nonclinical work explores biological activity and potential risks. Findings at this stage do not establish benefit in people.</p></article>
+<article class="card"><div class="num">STAGE 02</div><h3>Clinical studies</h3><p>Human studies, when authorized, investigate safety and tolerability, then evaluate potential effects in increasingly informative study designs and populations.</p></article>
+<article class="card"><div class="num">STAGE 03</div><h3>Regulatory review & monitoring</h3><p>Regulators assess submitted evidence and manufacturing information for a proposed use. Monitoring and safety evaluation continue after approval.</p></article>
+</div>
+<p style="color:var(--muted);font-size:12px;margin-top:14px">Clinical-trial phases are simplified here for orientation. Not every investigational product follows an identical development path, and being studied in a trial does not mean a product is approved.</p>
+</div>
+
+<div style="padding-top:62px">
+<div class="eyebrow">05 / Frequently asked questions</div><h2 style="font-size:30px;letter-spacing:-.04em;margin:10px 0 20px">Questions worth asking</h2>
+<div class="grid">
+<article class="card"><h3>Does FDA approval mean zero risk?</h3><p>No. Approval is a decision about a specific product and use based on the available evidence and benefit-risk assessment. It is not a guarantee that a medicine has no side effects or is suitable for everyone.</p></article>
+<article class="card"><h3>Does a COA prove a product is safe?</h3><p>No. A COA is only as informative as its testing scope, methods, sample identity, laboratory quality, and chain of custody. It does not establish clinical safety, effectiveness, or FDA approval.</p></article>
+<article class="card"><h3>Does research use mean approved for people?</h3><p>No. Research-use-only labeling does not establish authorization for human use. Do not use laboratory materials on yourself, another person, or an animal.</p></article>
+<article class="card"><h3>Are compounded drugs generic drugs?</h3><p>No. FDA explains that compounded drugs are not FDA-approved generic drugs and do not undergo the same premarket approval process.</p><a class="textlink" href="https://www.fda.gov/drugs/human-drug-compounding/compounding-and-fda-questions-and-answers" target="_blank" rel="noopener noreferrer">Read FDA guidance ↗</a></article>
+<article class="card"><h3>Does one study settle a question?</h3><p>Usually not. Consider replication, study design, sample size, endpoints, conflicts of interest, and whether findings apply to the population or context being discussed.</p></article>
+<article class="card"><h3>Where should I check current status?</h3><p>Use official FDA databases and announcements for current product approval and regulatory information. Avoid relying only on seller pages or social media.</p><a class="textlink" href="https://www.fda.gov/drugs/development-approval-process-drugs" target="_blank" rel="noopener noreferrer">FDA drug development overview ↗</a></article>
+</div>
+</div>
+</div></section>
+<section id="tools"><div class="wrap"><div class="split">
+<div class="copy"><div class="eyebrow">04 / Reference</div><h2>Tools and resources, thoughtfully curated.</h2><p>Find external educational references and research-related tools in one place. Third-party resources are independently operated; STORM does not control their content or availability.</p><ul><li>External calculators and reference materials</li><li>Links to scientific and educational sources</li><li>Clear labeling when a link is an affiliate link</li></ul></div>
+<div class="featurepanel"><div class="big">STORM</div><div class="sub">RESEARCH / RESOURCE INDEX</div><div class="rule"></div><p>Curated links are provided for informational convenience. Always review the source, its methodology, and its terms independently.</p><a class="textlink" href="https://pep-pedia.org/calculator" target="_blank" rel="noopener noreferrer">Open external calculator ↗</a></div>
+</div></div></section>
+<section id="about"><div class="wrap"><div class="split">
+<div class="featurepanel"><div class="eyebrow">STORM / PRINCIPLES</div><div class="big" style="margin-top:30px">01—03</div><div class="sub">CURIOSITY · CLARITY · TRANSPARENCY</div><div class="rule"></div><p>Better questions begin with better information.</p></div>
+<div class="copy"><div class="eyebrow">05 / About STORM</div><h2>Built around informed curiosity.</h2><p>STORM Research aims to make complex research topics easier to navigate through organized educational content, clear language, and transparent sourcing.</p><p>We distinguish scientific information from opinion, highlight uncertainty, and encourage readers to consult qualified professionals for personal health decisions.</p></div>
+</div></div></section>
+<section id="safety"><div class="wrap"><div class="sectionhead"><div><div class="eyebrow">06 / Important information</div><h2>Safety, scope & disclosures</h2></div><p>Transparency is part of the platform—not fine print.</p></div>
+<div class="notice"><strong>Educational disclaimer.</strong> STORM Research provides general educational and informational content only. It is not medical advice and is not intended to diagnose, treat, cure, or prevent any disease. Nothing on this website creates a clinician-patient relationship. Consult a qualified healthcare professional about personal health questions.</div>
+<div class="notice" style="margin-top:12px"><strong>Research-use notice.</strong> References to research compounds or third-party research products are not instructions or encouragement for human or veterinary use, self-experimentation, purchasing, preparation, or administration. Products described by third parties may have unknown risks, may not be approved for human use, and may be subject to legal restrictions. Do not use research materials on yourself, another person, or an animal.</div>
+<div class="notice" style="margin-top:12px"><strong>Editorial standards.</strong> Educational materials should identify sources where practical, distinguish evidence types, avoid unsupported efficacy or safety claims, and disclose relevant limitations. Third-party links are provided for reference; STORM is not responsible for external content, products, or services.</div>
+<p style="color:var(--muted);font-size:12px;margin-top:20px">Before public launch, add reviewed Privacy Policy and Terms of Use pages, confirm affiliate-program requirements, and obtain appropriate legal review for the site and its content.</p>
+</div></section>
+</main>
+<footer><div class="wrap"><div class="foot"><div><a class="brand" href="#home"><span class="mark">S</span><span>STORM<small>RESEARCH</small></span></a><p>Independent educational resources for peptide fundamentals, research terminology, scientific literature, and regulatory literacy.</p></div><div class="footlinks"><a href="#library">Library</a><a href="#knowledge">Knowledge</a><a href="#featured-partner">Partner</a><a href="#safety">Safety</a><a href="https://www.tiktok.com/@stormszn6" target="_blank" rel="noopener noreferrer">TikTok ↗</a></div></div><div class="copyright"><span>© 2026 STORM RESEARCH. ALL RIGHTS RESERVED.</span><span>SCIENCE · EDUCATION · DISCOVERY</span></div></div></footer>
+<script>const menu=document.getElementById('menu'),links=document.getElementById('navlinks');menu.addEventListener('click',()=>links.classList.toggle('open'));links.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>links.classList.remove('open')));</script>
+</body></html>
